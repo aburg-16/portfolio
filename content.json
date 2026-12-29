@@ -716,8 +716,6 @@
           "src": "assets/images/shared-projects/rocket-test-stand/render.webp",
           "thumbnail": "assets/images/shared-projects/rocket-test-stand/render-sm.webp",
           "caption": "Render of the tall aluminum test stand on a dark background.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rocket-test-stand.html",
           "width": 2000,
           "height": 1500,
           "thumbnailWidth": 900
@@ -726,8 +724,6 @@
           "src": "assets/images/shared-projects/rocket-test-stand/with-rocket.webp",
           "thumbnail": "assets/images/shared-projects/rocket-test-stand/with-rocket-sm.webp",
           "caption": "Tall narrow CAD model of the test stand with a white rocket inside the frame.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rocket-test-stand.html",
           "width": 385,
           "height": 1100,
           "thumbnailWidth": 315
@@ -736,8 +732,6 @@
           "src": "assets/images/shared-projects/rocket-test-stand/field.webp",
           "thumbnail": "assets/images/shared-projects/rocket-test-stand/field-sm.webp",
           "caption": "The aluminum test stand standing in a dirt clearing beside a gas cylinder and a red box, with trees behind.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rocket-test-stand.html",
           "width": 741,
           "height": 721,
           "thumbnailWidth": 741
@@ -746,8 +740,6 @@
           "src": "assets/images/shared-projects/rocket-test-stand/fos.webp",
           "thumbnail": "assets/images/shared-projects/rocket-test-stand/fos-sm.webp",
           "caption": "SolidWorks factor-of-safety plot of the tall frame, with purple load arrows at mid-height and green fixtures at the base.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rocket-test-stand.html",
           "width": 1200,
           "height": 1150,
           "thumbnailWidth": 900
@@ -769,7 +761,7 @@
         },
         {
           "label": "800-lbf Static Test Stand — Design & Analysis",
-          "content": "I designed the stand starting in October and fabricated it in the spring ahead of the static fire. It is a tall vertical aluminum frame with the vehicle inside the structure; thrust loads run from the engine interface through the mounting structure and longerons into an anchored base. A steel plate protects the exhaust-exposed region.\n\nA SolidWorks static study applied the 800-lbf design thrust at the engine-mount region to check the factor-of-safety distribution against the 2× objective. Renders, field photo, and FEA plot are credited to Justice Hickman-Maynard.",
+          "content": "I designed the stand starting in October and fabricated it in the spring ahead of the static fire. It is a tall vertical aluminum frame with the vehicle inside the structure; thrust loads run from the engine interface through the mounting structure and longerons into an anchored base. A steel plate protects the exhaust-exposed region.\n\nA SolidWorks static study applied the 800-lbf design thrust at the engine-mount region to check the factor-of-safety distribution against the 2× objective.",
           "images": [
             10,
             21,
@@ -1211,8 +1203,6 @@
           "src": "assets/images/shared-projects/rover-2425/render.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/render-sm.webp",
           "caption": "Render of the 2024–25 rover: a red and black space-frame chassis on six wheels, with a raised robotic arm.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1221,8 +1211,6 @@
           "src": "assets/images/shared-projects/rover-2425/cad-full.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/cad-full-sm.webp",
           "caption": "SolidWorks screenshot of the full rover assembly.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 919,
           "height": 977,
           "thumbnailWidth": 847
@@ -1231,8 +1219,6 @@
           "src": "assets/images/shared-projects/rover-2425/chassis-render.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/chassis-render-sm.webp",
           "caption": "Render of a black and red rectangular-tube space frame.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1241,8 +1227,6 @@
           "src": "assets/images/shared-projects/rover-2425/chassis.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/chassis-sm.webp",
           "caption": "SolidWorks screenshot of the space-frame chassis with red cross members.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1090,
           "height": 470,
           "thumbnailWidth": 900
@@ -1251,8 +1235,6 @@
           "src": "assets/images/shared-projects/rover-2425/chassis-fea.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/chassis-fea-sm.webp",
           "caption": "Stress plot of the chassis frame, colored mostly blue for low stress.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1699,
           "height": 620,
           "thumbnailWidth": 900
@@ -1261,8 +1243,6 @@
           "src": "assets/images/shared-projects/rover-2425/rb-render.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/rb-render-sm.webp",
           "caption": "Render of a six-wheel rocker-bogie suspension with black links and red wheel brackets.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1271,8 +1251,6 @@
           "src": "assets/images/shared-projects/rover-2425/rocker-bogie-1.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/rocker-bogie-1-sm.webp",
           "caption": "Rover chassis on a wooden stand with the rocker-bogie installed and wires running along the frame.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1281,8 +1259,6 @@
           "src": "assets/images/shared-projects/rover-2425/rocker-bogie-2.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/rocker-bogie-2-sm.webp",
           "caption": "The bare aluminum chassis and rocker-bogie suspension in a workshop.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1500,
           "thumbnailWidth": 900
@@ -1291,8 +1267,6 @@
           "src": "assets/images/shared-projects/rover-2425/rover-build.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/rover-build-sm.webp",
           "caption": "The rover on a wooden stand with the arm installed and electronics exposed.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1500,
           "thumbnailWidth": 900
@@ -1301,8 +1275,6 @@
           "src": "assets/images/shared-projects/rover-2425/rover-yellow.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/rover-yellow-sm.webp",
           "caption": "The 2024–25 rover on a workbench against a yellow wall: an aluminum space frame on six wheels, with the arm raised.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1500,
           "thumbnailWidth": 900
@@ -1311,8 +1283,6 @@
           "src": "assets/images/shared-projects/rover-2425/rover-justice.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/rover-justice-sm.webp",
           "caption": "Justice kneeling beside the rover, working on the arm's base while a teammate works behind.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1500,
           "thumbnailWidth": 900
@@ -1321,8 +1291,6 @@
           "src": "assets/images/shared-projects/rover-2425/arm-render.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/arm-render-sm.webp",
           "caption": "Render of a red and black five-axis arm on a white background.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1331,8 +1299,6 @@
           "src": "assets/images/shared-projects/rover-2425/arm-cad.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/arm-cad-sm.webp",
           "caption": "SolidWorks screenshot of the arm, bent at the elbow.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1321,
           "height": 1057,
           "thumbnailWidth": 900
@@ -1341,8 +1307,6 @@
           "src": "assets/images/shared-projects/rover-2425/arm-cad-straight.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/arm-cad-straight-sm.webp",
           "caption": "SolidWorks screenshot of the arm standing straight up.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 427,
           "height": 713,
           "thumbnailWidth": 427
@@ -1351,8 +1315,6 @@
           "src": "assets/images/shared-projects/rover-2425/arm-justice.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/arm-justice-sm.webp",
           "caption": "Justice wearing safety glasses, wiring the electronics on the built arm.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1361,8 +1323,6 @@
           "src": "assets/images/shared-projects/rover-2425/gripper-v1.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/gripper-v1-sm.webp",
           "caption": "SolidWorks screenshot of a red aluminum gripper mounted on the arm's wrist.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1814,
           "height": 1052,
           "thumbnailWidth": 900
@@ -1371,8 +1331,6 @@
           "src": "assets/images/shared-projects/rover-2425/gripper-v2.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/gripper-v2-sm.webp",
           "caption": "Front render of a red gripper with two fingers on linkages.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 2000,
           "height": 1546,
           "thumbnailWidth": 900
@@ -1381,8 +1339,6 @@
           "src": "assets/images/shared-projects/rover-2425/gripper-worm.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/gripper-worm-sm.webp",
           "caption": "Close-up CAD view through a transparent cover showing a worm driving two gears connected to red finger links.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 982,
           "height": 796,
           "thumbnailWidth": 900
@@ -1391,8 +1347,6 @@
           "src": "assets/images/shared-projects/rover-2425/team.webp",
           "thumbnail": "assets/images/shared-projects/rover-2425/team-sm.webp",
           "caption": "Six club members posing in front of the arm on a display table.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 1600,
           "height": 1200,
           "thumbnailWidth": 900
@@ -1401,8 +1355,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-render.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-render-sm.webp",
           "caption": "Studio render of a red and black robotic arm with long carbon-fiber links and a parallel gripper.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1125,
           "thumbnailWidth": 900
@@ -1411,8 +1363,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-base.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-base-sm.webp",
           "caption": "Render of the arm base: red aluminum yoke plates around a gear stage on a square mounting plate.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1125,
           "thumbnailWidth": 900
@@ -1421,8 +1371,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-stage1.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-stage1-sm.webp",
           "caption": "Render of the upper-arm link: a carbon-fiber beam with red end plates and white timing pulleys at both ends.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1125,
           "thumbnailWidth": 900
@@ -1431,8 +1379,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-stage2.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-stage2-sm.webp",
           "caption": "Render of the forearm segment with carbon-fiber tube and black housings.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1125,
           "thumbnailWidth": 900
@@ -1441,8 +1387,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-machining.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-machining-sm.webp",
           "caption": "An aluminum part being machined on a CNC mill, surrounded by chips.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1451,8 +1395,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-shoulder.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-shoulder-sm.webp",
           "caption": "The arm's shoulder and upper link clamped to a bench, showing large pulleys and a timing belt.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1461,8 +1403,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-assembly.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-assembly-sm.webp",
           "caption": "The full arm assembled on a stand, with a long carbon-fiber link and belt drive.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1471,8 +1411,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-bench.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-bench-sm.webp",
           "caption": "The robotic arm mounted on a test stand in front of a whiteboard covered in notes.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1481,8 +1419,6 @@
           "src": "assets/images/shared-projects/rover-2526/arm-base-test.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/arm-base-test-sm.webp",
           "caption": "Two large motor units with waterjet-cut aluminum plates on a workbench next to a power supply.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1491,8 +1427,6 @@
           "src": "assets/images/shared-projects/rover-2526/justice-arm.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/justice-arm-sm.webp",
           "caption": "Justice, in a plaid shirt and glasses, assembling the arm on top of the rover.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1501,8 +1435,6 @@
           "src": "assets/images/shared-projects/rover-2526/gripper-g1.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/gripper-g1-sm.webp",
           "caption": "Front render of a red aluminum gripper with a central ball screw and two parallel jaws on linkages.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1546,
           "thumbnailWidth": 900
@@ -1511,8 +1443,6 @@
           "src": "assets/images/shared-projects/rover-2526/gripper-g2.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/gripper-g2-sm.webp",
           "caption": "Render of a simpler gripper: a red body with two dark-gray jaws.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1546,
           "thumbnailWidth": 900
@@ -1521,8 +1451,6 @@
           "src": "assets/images/shared-projects/rover-2526/gripper-hand.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/gripper-hand-sm.webp",
           "caption": "Justice holding the aluminum linkage gripper; a laptop behind shows the same gripper in CAD.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 900,
           "height": 1600,
           "thumbnailWidth": 506
@@ -1531,8 +1459,6 @@
           "src": "assets/images/shared-projects/rover-2526/gripper-test.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/gripper-test-sm.webp",
           "caption": "The aluminum gripper attached to the arm on a bench, wired to a laptop.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1541,8 +1467,6 @@
           "src": "assets/images/shared-projects/rover-2526/pdr-gripper.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/pdr-gripper-sm.webp",
           "caption": "Close-up render of the red linkage gripper attached to the arm's wrist.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1551,8 +1475,6 @@
           "src": "assets/images/shared-projects/rover-2526/pdr-rocker.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/pdr-rocker-sm.webp",
           "caption": "Render of the suspension: black carbon rocker arms, a wheel with a hub motor, and a red differential bar across the top.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1561,8 +1483,6 @@
           "src": "assets/images/shared-projects/rover-2526/rocker-chassis.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rocker-chassis-sm.webp",
           "caption": "The rover chassis on a wooden stand with the rocker suspension partially installed and wiring exposed.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1571,8 +1491,6 @@
           "src": "assets/images/shared-projects/rover-2526/rocker-detail.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rocker-detail-sm.webp",
           "caption": "Close-up of the rover's side showing the rocker pivot plate and a wheel.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1581,8 +1499,6 @@
           "src": "assets/images/shared-projects/rover-2526/rocker-weld.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rocker-weld-sm.webp",
           "caption": "An aluminum A-frame rocker standing on two black off-road wheels.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1500,
           "thumbnailWidth": 900
@@ -1591,8 +1507,6 @@
           "src": "assets/images/shared-projects/rover-2526/hub-drawing.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/hub-drawing-sm.webp",
           "caption": "Engineering drawing of a flanged hub with a section view and dimensions.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 753,
           "height": 414,
           "thumbnailWidth": 753
@@ -1601,8 +1515,6 @@
           "src": "assets/images/shared-projects/rover-2526/pdr-angled.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/pdr-angled-sm.webp",
           "caption": "Angled render of the full rover showing the arm, chassis and rocker suspension.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1611,8 +1523,6 @@
           "src": "assets/images/shared-projects/rover-2526/pdr-side.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/pdr-side-sm.webp",
           "caption": "Side-view render of the full rover with the arm raised over a black and red frame on four wheels.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1621,8 +1531,6 @@
           "src": "assets/images/shared-projects/rover-2526/sar-render.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/sar-render-sm.webp",
           "caption": "Render of the full rover in a dark studio, with the arm raised and a vertical science module on the chassis.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -1631,8 +1539,6 @@
           "src": "assets/images/shared-projects/rover-2526/rover-yellow.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rover-yellow-sm.webp",
           "caption": "The finished 2025–26 rover against a yellow wall, arm raised.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1539,
           "height": 1600,
           "thumbnailWidth": 866
@@ -1641,8 +1547,6 @@
           "src": "assets/images/shared-projects/rover-2526/rover-lab.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rover-lab-sm.webp",
           "caption": "The finished rover parked in a lab with workbenches and shelving.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1651,8 +1555,6 @@
           "src": "assets/images/shared-projects/rover-2526/rover-front.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rover-front-sm.webp",
           "caption": "Front view of the rover with the black arm folded upright above the chassis.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1661,8 +1563,6 @@
           "src": "assets/images/shared-projects/rover-2526/rover-lockers.webp",
           "thumbnail": "assets/images/shared-projects/rover-2526/rover-lockers-sm.webp",
           "caption": "The rover with its arm raised beside a row of lockers.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 1500,
           "height": 2000,
           "thumbnailWidth": 675
@@ -1741,7 +1641,7 @@
         },
         {
           "label": "2024–25 Arm & Gripper — Team Hardware",
-          "content": "The five-degree-of-freedom arm and gripper views show the team hardware that manufacturing and assembly work supported. CAD, renders, build photographs, and demonstration media are credited to Justice Hickman-Maynard.\n\nThe arm demonstration shows its physical range of motion, while the gripper views explain the mechanism and its packaging at the end of the arm. The group photograph documents the broader club effort behind the assembled hardware.",
+          "content": "The five-degree-of-freedom arm and gripper views show the team hardware that manufacturing and assembly work supported.\n\nThe arm demonstration shows its physical range of motion, while the gripper views explain the mechanism and its packaging at the end of the arm. The group photograph documents the broader club effort behind the assembled hardware.",
           "images": [
             29,
             30,
@@ -1841,8 +1741,6 @@
           "src": "assets/video/shared-projects/arm5-demo.mp4",
           "poster": "assets/video/shared-projects/arm5-demo-poster.jpg",
           "caption": "2024–25 five-DoF arm range-of-motion demonstration with team members.",
-          "credit": "Video: Justice Hickman-Maynard · HURC team archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2425.html",
           "width": 540,
           "height": 960
         },
@@ -1850,8 +1748,6 @@
           "src": "assets/video/shared-projects/arm6-teleop.mp4",
           "poster": "assets/video/shared-projects/arm6-teleop-poster.jpg",
           "caption": "Six-DoF arm teleoperation on the rover; source clip is shown at 2.5× speed.",
-          "credit": "Video: Justice Hickman-Maynard · HURC team archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 848,
           "height": 480
         },
@@ -1859,8 +1755,6 @@
           "src": "assets/video/shared-projects/arm6-justice.mp4",
           "poster": "assets/video/shared-projects/arm6-justice-poster.jpg",
           "caption": "Justice Hickman-Maynard with the six-DoF arm during bring-up.",
-          "credit": "Video: Justice Hickman-Maynard · HURC team archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 480,
           "height": 848
         },
@@ -1868,8 +1762,6 @@
           "src": "assets/video/shared-projects/arm6-rviz.mp4",
           "poster": "assets/video/shared-projects/arm6-rviz-poster.jpg",
           "caption": "RViz model following an interactive end-effector target; team software context.",
-          "credit": "Video: Justice Hickman-Maynard · HURC team archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 960,
           "height": 540
         },
@@ -1877,8 +1769,6 @@
           "src": "assets/video/shared-projects/rocker-drive.mp4",
           "poster": "assets/video/shared-projects/rocker-drive-poster.jpg",
           "caption": "First drive test of the four-wheel rocker suspension, November 2025.",
-          "credit": "Video: Justice Hickman-Maynard · HURC team archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 480,
           "height": 848
         },
@@ -1886,8 +1776,6 @@
           "src": "assets/video/shared-projects/rover2526-drive.mp4",
           "poster": "assets/video/shared-projects/rover2526-drive-poster.jpg",
           "caption": "Integrated 2025–26 rover driving through the hallway.",
-          "credit": "Video: Justice Hickman-Maynard · HURC team archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/rover-2526.html",
           "width": 848,
           "height": 480
         }
@@ -2744,8 +2632,6 @@
           "src": "assets/images/shared-projects/bamf/rig-render.webp",
           "thumbnail": "assets/images/shared-projects/bamf/rig-render-sm.webp",
           "caption": "Render of the BAMF test rig: a DC gearmotor on a black stand coupled through a blue backlash inducer to an output shaft and encoder.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 2000,
           "height": 1600,
           "thumbnailWidth": 900
@@ -2754,8 +2640,6 @@
           "src": "assets/images/shared-projects/bamf/fig-setup.webp",
           "thumbnail": "assets/images/shared-projects/bamf/fig-setup-sm.webp",
           "caption": "Photos of the test rig with an Arduino, motor driver, gearmotor and encoders.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 1491,
           "height": 640,
           "thumbnailWidth": 900
@@ -2764,8 +2648,6 @@
           "src": "assets/images/shared-projects/bamf/inducers.webp",
           "thumbnail": "assets/images/shared-projects/bamf/inducers-sm.webp",
           "caption": "A row of seven dark 3D-printed coupling parts lined up on a wooden table.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 2000,
           "height": 491,
           "thumbnailWidth": 900
@@ -2774,8 +2656,6 @@
           "src": "assets/images/shared-projects/bamf/fig-backlash-inducers.webp",
           "thumbnail": "assets/images/shared-projects/bamf/fig-backlash-inducers-sm.webp",
           "caption": "Two blue CAD discs with rounded internal cutouts of different sizes.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 1040,
           "height": 638,
           "thumbnailWidth": 900
@@ -2784,8 +2664,6 @@
           "src": "assets/images/shared-projects/bamf/fig-friction-inducer.webp",
           "thumbnail": "assets/images/shared-projects/bamf/fig-friction-inducer-sm.webp",
           "caption": "Left: a dark blue clamp profile with a red arrow across its gap. Right: a photo of the clamp screw with marks.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 1138,
           "height": 530,
           "thumbnailWidth": 900
@@ -2794,8 +2672,6 @@
           "src": "assets/images/shared-projects/bamf/fig-backlash.webp",
           "thumbnail": "assets/images/shared-projects/bamf/fig-backlash-sm.webp",
           "caption": "Bar chart of identified backlash per trial, rising in steps from about 8 to 29 degrees across five colored groups.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 1431,
           "height": 522,
           "thumbnailWidth": 900
@@ -2804,8 +2680,6 @@
           "src": "assets/images/shared-projects/bamf/fig-friction.webp",
           "thumbnail": "assets/images/shared-projects/bamf/fig-friction-sm.webp",
           "caption": "Bar chart of Coulomb friction coefficients across trials in four colors.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 1431,
           "height": 572,
           "thumbnailWidth": 900
@@ -2814,8 +2688,6 @@
           "src": "assets/images/shared-projects/bamf/fig-comparison.webp",
           "thumbnail": "assets/images/shared-projects/bamf/fig-comparison-sm.webp",
           "caption": "Two columns of five stacked time-series plots comparing the baseline and compensated controllers.",
-          "credit": "Media: Justice Hickman-Maynard · shared project archive",
-          "creditUrl": "https://justaclack3r.github.io/projects/bamf.html",
           "width": 1532,
           "height": 1000,
           "thumbnailWidth": 900

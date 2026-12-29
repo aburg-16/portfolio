@@ -23,7 +23,6 @@ for (const [id, project] of Object.entries(data.projects)) {
     if (image.thumbnail) {
       assert(fs.existsSync(path.join(root, image.thumbnail)), `${id}: missing thumbnail`);
       assert(image.width >= image.thumbnailWidth && image.height > 0, `${id}: image dimensions`);
-      assert(image.credit && image.creditUrl, `${id}: missing shared-image credit`);
     }
   }
   const videoIndices = project.deepDive.flatMap(section => section.videos || []);
@@ -32,7 +31,7 @@ for (const [id, project] of Object.entries(data.projects)) {
   for (const video of project.videos || []) {
     assert(fs.existsSync(path.join(root, video.src)), `${id}: missing video`);
     assert(fs.existsSync(path.join(root, video.poster)), `${id}: missing video poster`);
-    assert(video.caption && video.credit && video.width && video.height, `${id}: video metadata`);
+    assert(video.caption && video.width && video.height, `${id}: video metadata`);
     const bytes = fs.readFileSync(path.join(root, video.src));
     assert.equal(bytes.toString('ascii', 4, 8), 'ftyp', `${id}: invalid MP4 header`);
     assert(bytes.includes(Buffer.from('moov')), `${id}: missing MP4 metadata`);

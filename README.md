@@ -175,8 +175,8 @@ Attachment references for three documents absent from the local files are preser
 
 ## Shared project images and demo videos
 
-The rocket-test-stand, rover-2425, rover-2526, and BAMF image folders from the local `justaClack3r.github.io` archive are copied into `assets/images/shared-projects/`. Both full-size images and smaller WebP variants are retained. Each imported image stores a caption, dimensions, and a visible credit link to Justice Hickman-Maynard's source project page.
+The rocket-test-stand, rover-2425, rover-2526, and BAMF image folders live in `assets/images/shared-projects/`. Both full-size images and smaller WebP variants are retained. Each image stores a caption and dimensions.
 
-The rover case study groups the 2024–25 and 2025–26 media by subsystem. Six demo videos and their poster images live in `assets/video/shared-projects/`: the five-DoF arm, six-DoF arm bring-up, arm teleoperation, RViz model, rocker drive, and full-rover drive. Project-level `videos` entries hold the file, poster, dimensions, caption, and credit; a narrative section's `videos` array assigns those clips by index. Videos use native controls, preload no video data, and do not autoplay. Download links are available below each clip.
+The rover case study groups the 2024–25 and 2025–26 media by subsystem. Six demo videos and their poster images live in `assets/video/shared-projects/`: the five-DoF arm, six-DoF arm bring-up, arm teleoperation, RViz model, rocker drive, and full-rover drive. Project-level `videos` entries hold the file, poster, dimensions, and caption; a narrative section's `videos` array assigns those clips by index. Videos use native controls, preload no video data, and do not autoplay. Download links are available below each clip.
 
 The 800-lbf HRPG stand has its own project page, separate from the later modular-stand concept. BAMF apparatus design is credited to Justice; its modeling, controller, and experiments are identified as shared work. Run `node verify-project-pages.cjs` to check image/video coverage, local files, media metadata, and section links after edits.
